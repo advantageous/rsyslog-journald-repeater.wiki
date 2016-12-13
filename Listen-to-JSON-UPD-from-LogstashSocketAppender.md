@@ -131,3 +131,5 @@ https://gobyexample.com/json
 ```java
     compile 'net.logstash.logback:logstash-logback-encoder:4.6'
 ```
+
+This would work with https://www.npmjs.com/package/logstash-client too. 
